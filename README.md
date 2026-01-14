@@ -24,7 +24,7 @@ uv run python create_cal.py /path/to/screenshot.png --output events.cal --year 2
 
 ## Parse a .cal file
 ```bash
-uv run python cal_parser.py /path/to/events.cal
+uv run python parse_cal.py /path/to/events.cal
 ```
 
 ### What it expects from the screenshot
